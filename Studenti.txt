@@ -1,0 +1,11 @@
+1;Ionel;Paul;10 4 9 4 8;Electronica;PIU,PCLP,POO;cu taxa
+2;Ionut;Paul;10 4 9 4 8;Electronica;PIU,PCLP,POO;cu bursa
+3;Gavril;Dan;10 4 8 9;Calculatoare;PCLP,POO,Fizica,DCE;buget
+4;Ionut;Paul;10 4 9 4 8;Calculatoare;;cu taxa
+5;Jhonny;Daniel;10 9 8;Calculatoare;PIU,PCLP,POO;buget
+6;Jhonny;Daniel;10 9 8;Calculatoare;PIU,PCLP,POO;buget
+7;Jhonny;Daniel;10 9 8;Calculatoare;PIU,PCLP,POO;buget
+8;Jhonny;Daniel;10 9 8;Calculatoare;PIU,PCLP,POO;buget
+9;Jhonny;Daniel;10 9 8;Calculatoare;PIU,PCLP,POO;buget
+10;Jhonny;Daniel;10 9 8;Calculatoare;PIU,PCLP,POO;buget
+11;Jhonny;Daniel;10 9 8;Calculatoare;PIU,PCLP,POO;buget
